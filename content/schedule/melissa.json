@@ -1,8 +1,8 @@
 {
   "_generated": "DO NOT EDIT BY HAND. Rebuilt daily by scripts/harvest-schedule.mjs.",
   "teacher": "Melissa Carey",
-  "generatedAt": "2026-11-27T18:54:35.741Z",
-  "rangeStart": "2026-11-27",
+  "generatedAt": "2026-11-28T17:29:57.071Z",
+  "rangeStart": "2026-11-28",
   "weeks": 4,
   "sources": [
     {
@@ -31,7 +31,7 @@
       "label": "CURA Yoga Center",
       "status": "ok",
       "classes": 1,
-      "scanned": 243
+      "scanned": 246
     },
     {
       "id": "prenatal",
@@ -86,7 +86,7 @@
       "sortKey": "2026-11-29T0660"
     },
     {
-      "id": "soultree:8360888",
+      "id": "soultree:50360688",
       "date": "2026-11-29",
       "startTime": "6:00 PM",
       "endTime": "7:15 PM",
@@ -100,7 +100,7 @@
       "sortKey": "2026-11-29T1080"
     },
     {
-      "id": "soultree:8360952",
+      "id": "soultree:50360752",
       "date": "2026-11-30",
       "startTime": "12:00 PM",
       "endTime": "1:00 PM",
@@ -146,7 +146,7 @@
       "sortKey": "2026-12-06T0660"
     },
     {
-      "id": "soultree:37308000",
+      "id": "soultree:50538320",
       "date": "2026-12-06",
       "startTime": "6:00 PM",
       "endTime": "7:15 PM",
@@ -160,7 +160,7 @@
       "sortKey": "2026-12-06T1080"
     },
     {
-      "id": "soultree:37308064",
+      "id": "soultree:50538384",
       "date": "2026-12-07",
       "startTime": "12:00 PM",
       "endTime": "1:00 PM",
@@ -190,7 +190,7 @@
       "sortKey": "2026-12-09T1140"
     },
     {
-      "id": "cura:ccee8544-fec7-4842-b405-9fa128467055",
+      "id": "cura:139f8993-fc30-4f07-a217-2abf42ea064b",
       "date": "2026-12-12",
       "startTime": "2:00 PM",
       "endTime": "3:30 PM",
@@ -222,7 +222,7 @@
       "sortKey": "2026-12-13T0660"
     },
     {
-      "id": "soultree:37551872",
+      "id": "soultree:11241024",
       "date": "2026-12-13",
       "startTime": "6:00 PM",
       "endTime": "7:15 PM",
@@ -236,7 +236,7 @@
       "sortKey": "2026-12-13T1080"
     },
     {
-      "id": "soultree:37551936",
+      "id": "soultree:11241088",
       "date": "2026-12-14",
       "startTime": "12:00 PM",
       "endTime": "1:00 PM",
@@ -266,7 +266,7 @@
       "sortKey": "2026-12-20T0660"
     },
     {
-      "id": "soultree:911664",
+      "id": "soultree:44884552",
       "date": "2026-12-20",
       "startTime": "5:30 PM",
       "endTime": "7:30 PM",
@@ -280,7 +280,7 @@
       "sortKey": "2026-12-20T1050"
     },
     {
-      "id": "soultree:911680",
+      "id": "soultree:44884568",
       "date": "2026-12-20",
       "startTime": "6:00 PM",
       "endTime": "7:15 PM",
@@ -294,7 +294,7 @@
       "sortKey": "2026-12-20T1080"
     },
     {
-      "id": "soultree:911744",
+      "id": "soultree:44884632",
       "date": "2026-12-21",
       "startTime": "12:00 PM",
       "endTime": "1:00 PM",
