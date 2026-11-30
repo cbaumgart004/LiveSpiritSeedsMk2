@@ -1,16 +1,16 @@
 {
   "_generated": "DO NOT EDIT BY HAND. Rebuilt daily by scripts/harvest-schedule.mjs.",
   "teacher": "Melissa Carey",
-  "generatedAt": "2026-11-29T17:44:48.411Z",
-  "rangeStart": "2026-11-29",
+  "generatedAt": "2026-11-30T22:27:22.482Z",
+  "rangeStart": "2026-11-30",
   "weeks": 4,
   "sources": [
     {
       "id": "soultree",
       "label": "Soul Tree Yoga",
       "status": "ok",
-      "classes": 9,
-      "scanned": 167
+      "classes": 5,
+      "scanned": 160
     },
     {
       "id": "mesa",
@@ -31,7 +31,7 @@
       "label": "CURA Yoga Center",
       "status": "ok",
       "classes": 1,
-      "scanned": 247
+      "scanned": 246
     },
     {
       "id": "prenatal",
@@ -70,50 +70,6 @@
   ],
   "sessions": [
     {
-      "id": "prenatal:75ed6e50-e652-4c85-9d8b-62ed85d4b8e2_1795975200",
-      "date": "2026-11-29",
-      "startTime": "11:00 AM",
-      "endTime": "12:00 PM",
-      "timezone": "MST",
-      "name": "Prenatal Yoga Class with Community Roots Midwife Collective",
-      "type": "",
-      "level": "",
-      "staff": "Melissa Carey",
-      "studio": "Community Roots Midwife Collective",
-      "studioUrl": "https://spiritseedswellnessmelissacarey.offeringtree.com/schedule",
-      "bookUrl": "https://spiritseedswellnessmelissacarey.offeringtree.com/offerings/book?offering=dce1d1ab-739c-45ce-b658-2b42013469cc",
-      "cost": "",
-      "sortKey": "2026-11-29T0660"
-    },
-    {
-      "id": "soultree:64194728",
-      "date": "2026-11-29",
-      "startTime": "6:00 PM",
-      "endTime": "7:15 PM",
-      "timezone": "MST",
-      "name": "Yin & Restore with Sound Healing",
-      "type": "Classes",
-      "level": "",
-      "staff": "Melissa Carey",
-      "studio": "Soul Tree Yoga",
-      "studioUrl": "https://soultreecolorado.com/classes/yogaschedules/",
-      "sortKey": "2026-11-29T1080"
-    },
-    {
-      "id": "soultree:64194792",
-      "date": "2026-11-30",
-      "startTime": "12:00 PM",
-      "endTime": "1:00 PM",
-      "timezone": "MST",
-      "name": "Lunchtime Accessible Yoga",
-      "type": "Classes",
-      "level": "",
-      "staff": "Melissa Carey",
-      "studio": "Soul Tree Yoga",
-      "studioUrl": "https://soultreecolorado.com/classes/yogaschedules/",
-      "sortKey": "2026-11-30T0720"
-    },
-    {
       "id": "allpurpose:140053801",
       "date": "2026-12-02",
       "startTime": "7:00 PM",
@@ -146,7 +102,7 @@
       "sortKey": "2026-12-06T0660"
     },
     {
-      "id": "soultree:58380736",
+      "id": "soultree:19392872",
       "date": "2026-12-06",
       "startTime": "6:00 PM",
       "endTime": "7:15 PM",
@@ -158,20 +114,6 @@
       "studio": "Soul Tree Yoga",
       "studioUrl": "https://soultreecolorado.com/classes/yogaschedules/",
       "sortKey": "2026-12-06T1080"
-    },
-    {
-      "id": "soultree:58380800",
-      "date": "2026-12-07",
-      "startTime": "12:00 PM",
-      "endTime": "1:00 PM",
-      "timezone": "MST",
-      "name": "Lunchtime Accessible Yoga",
-      "type": "Classes",
-      "level": "",
-      "staff": "Melissa Carey",
-      "studio": "Soul Tree Yoga",
-      "studioUrl": "https://soultreecolorado.com/classes/yogaschedules/",
-      "sortKey": "2026-12-07T0720"
     },
     {
       "id": "allpurpose:140570723",
@@ -190,7 +132,7 @@
       "sortKey": "2026-12-09T1140"
     },
     {
-      "id": "cura:464425c6-b1e0-4b4f-bf15-b9ab9154d8fb",
+      "id": "cura:46eac614-d821-49b5-8005-f6c229b721fb",
       "date": "2026-12-12",
       "startTime": "2:00 PM",
       "endTime": "3:30 PM",
@@ -222,7 +164,7 @@
       "sortKey": "2026-12-13T0660"
     },
     {
-      "id": "soultree:12848152",
+      "id": "soultree:19339096",
       "date": "2026-12-13",
       "startTime": "6:00 PM",
       "endTime": "7:15 PM",
@@ -234,20 +176,6 @@
       "studio": "Soul Tree Yoga",
       "studioUrl": "https://soultreecolorado.com/classes/yogaschedules/",
       "sortKey": "2026-12-13T1080"
-    },
-    {
-      "id": "soultree:12848216",
-      "date": "2026-12-14",
-      "startTime": "12:00 PM",
-      "endTime": "1:00 PM",
-      "timezone": "MST",
-      "name": "Lunchtime Accessible Yoga",
-      "type": "Classes",
-      "level": "",
-      "staff": "Melissa Carey",
-      "studio": "Soul Tree Yoga",
-      "studioUrl": "https://soultreecolorado.com/classes/yogaschedules/",
-      "sortKey": "2026-12-14T0720"
     },
     {
       "id": "prenatal:75ed6e50-e652-4c85-9d8b-62ed85d4b8e2_1797789600",
@@ -266,7 +194,7 @@
       "sortKey": "2026-12-20T0660"
     },
     {
-      "id": "soultree:63649904",
+      "id": "soultree:82888952",
       "date": "2026-12-20",
       "startTime": "5:30 PM",
       "endTime": "7:30 PM",
@@ -280,7 +208,7 @@
       "sortKey": "2026-12-20T1050"
     },
     {
-      "id": "soultree:63649920",
+      "id": "soultree:82888968",
       "date": "2026-12-20",
       "startTime": "6:00 PM",
       "endTime": "7:15 PM",
@@ -294,18 +222,34 @@
       "sortKey": "2026-12-20T1080"
     },
     {
-      "id": "soultree:63649984",
-      "date": "2026-12-21",
-      "startTime": "12:00 PM",
-      "endTime": "1:00 PM",
+      "id": "prenatal:75ed6e50-e652-4c85-9d8b-62ed85d4b8e2_1798394400",
+      "date": "2026-12-27",
+      "startTime": "11:00 AM",
+      "endTime": "12:00 PM",
       "timezone": "MST",
-      "name": "Lunchtime Accessible Yoga",
+      "name": "Prenatal Yoga Class with Community Roots Midwife Collective",
+      "type": "",
+      "level": "",
+      "staff": "Melissa Carey",
+      "studio": "Community Roots Midwife Collective",
+      "studioUrl": "https://spiritseedswellnessmelissacarey.offeringtree.com/schedule",
+      "bookUrl": "https://spiritseedswellnessmelissacarey.offeringtree.com/offerings/book?offering=dce1d1ab-739c-45ce-b658-2b42013469cc",
+      "cost": "",
+      "sortKey": "2026-12-27T0660"
+    },
+    {
+      "id": "soultree:82272448",
+      "date": "2026-12-27",
+      "startTime": "6:00 PM",
+      "endTime": "7:15 PM",
+      "timezone": "MST",
+      "name": "Yin & Restore with Sound Healing",
       "type": "Classes",
       "level": "",
       "staff": "Melissa Carey",
       "studio": "Soul Tree Yoga",
       "studioUrl": "https://soultreecolorado.com/classes/yogaschedules/",
-      "sortKey": "2026-12-21T0720"
+      "sortKey": "2026-12-27T1080"
     }
   ]
 }
