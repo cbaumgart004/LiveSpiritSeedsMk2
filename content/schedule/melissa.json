@@ -1,8 +1,8 @@
 {
   "_generated": "DO NOT EDIT BY HAND. Rebuilt daily by scripts/harvest-schedule.mjs.",
   "teacher": "Melissa Carey",
-  "generatedAt": "2026-12-03T11:25:59.439Z",
-  "rangeStart": "2026-12-03",
+  "generatedAt": "2026-12-04T17:54:21.736Z",
+  "rangeStart": "2026-12-04",
   "weeks": 4,
   "sources": [
     {
@@ -10,7 +10,7 @@
       "label": "Soul Tree Yoga",
       "status": "ok",
       "classes": 5,
-      "scanned": 163
+      "scanned": 161
     },
     {
       "id": "mesa",
@@ -31,7 +31,7 @@
       "label": "CURA Yoga Center",
       "status": "ok",
       "classes": 1,
-      "scanned": 249
+      "scanned": 244
     },
     {
       "id": "prenatal",
@@ -86,7 +86,7 @@
       "sortKey": "2026-12-06T0660"
     },
     {
-      "id": "soultree:6626296",
+      "id": "soultree:7158320",
       "date": "2026-12-06",
       "startTime": "6:00 PM",
       "endTime": "7:15 PM",
@@ -116,7 +116,7 @@
       "sortKey": "2026-12-09T1140"
     },
     {
-      "id": "cura:76f20662-ef03-4ea9-9e12-f6007f13fb88",
+      "id": "cura:ec035972-a18a-4a53-b1fb-a83bba43ffc0",
       "date": "2026-12-12",
       "startTime": "2:00 PM",
       "endTime": "3:30 PM",
@@ -148,7 +148,7 @@
       "sortKey": "2026-12-13T0660"
     },
     {
-      "id": "soultree:6628384",
+      "id": "soultree:7137208",
       "date": "2026-12-13",
       "startTime": "6:00 PM",
       "endTime": "7:15 PM",
@@ -178,7 +178,7 @@
       "sortKey": "2026-12-20T0660"
     },
     {
-      "id": "soultree:2366536",
+      "id": "soultree:7054408",
       "date": "2026-12-20",
       "startTime": "5:30 PM",
       "endTime": "7:30 PM",
@@ -192,7 +192,7 @@
       "sortKey": "2026-12-20T1050"
     },
     {
-      "id": "soultree:2366552",
+      "id": "soultree:7054424",
       "date": "2026-12-20",
       "startTime": "6:00 PM",
       "endTime": "7:15 PM",
@@ -222,7 +222,7 @@
       "sortKey": "2026-12-27T0660"
     },
     {
-      "id": "soultree:6648104",
+      "id": "soultree:7056512",
       "date": "2026-12-27",
       "startTime": "6:00 PM",
       "endTime": "7:15 PM",
