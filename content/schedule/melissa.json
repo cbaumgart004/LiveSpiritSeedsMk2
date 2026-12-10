@@ -1,8 +1,8 @@
 {
   "_generated": "DO NOT EDIT BY HAND. Rebuilt daily by scripts/harvest-schedule.mjs.",
   "teacher": "Melissa Carey",
-  "generatedAt": "2026-12-08T21:19:06.832Z",
-  "rangeStart": "2026-12-08",
+  "generatedAt": "2026-12-10T00:00:37.123Z",
+  "rangeStart": "2026-12-10",
   "weeks": 4,
   "sources": [
     {
@@ -10,7 +10,7 @@
       "label": "Soul Tree Yoga",
       "status": "ok",
       "classes": 5,
-      "scanned": 158
+      "scanned": 161
     },
     {
       "id": "mesa",
@@ -24,14 +24,14 @@
       "label": "All Purpose Yoga",
       "status": "stale",
       "detail": "sessions API returned HTTP 400",
-      "classes": 1
+      "classes": 0
     },
     {
       "id": "cura",
       "label": "CURA Yoga Center",
       "status": "ok",
       "classes": 1,
-      "scanned": 246
+      "scanned": 250
     },
     {
       "id": "prenatal",
@@ -70,23 +70,7 @@
   ],
   "sessions": [
     {
-      "id": "allpurpose:140570723",
-      "date": "2026-12-09",
-      "startTime": "7:00 PM",
-      "endTime": "8:00 PM",
-      "timezone": "MST",
-      "name": "Restorative Yin and Sound Healing",
-      "type": "",
-      "level": "",
-      "staff": "Melissa Christine Carey",
-      "studio": "All Purpose Yoga",
-      "studioUrl": "https://allpurposeyoga.com/schedule/",
-      "bookUrl": "https://momence.com/s/140570723",
-      "cost": "",
-      "sortKey": "2026-12-09T1140"
-    },
-    {
-      "id": "cura:dc54a5d1-4f99-4c29-b1cf-81332e8d284e",
+      "id": "cura:7ebbd8cb-2099-425d-a1ea-c346158ef5cb",
       "date": "2026-12-12",
       "startTime": "2:00 PM",
       "endTime": "3:30 PM",
@@ -118,7 +102,7 @@
       "sortKey": "2026-12-13T0660"
     },
     {
-      "id": "soultree:13820032",
+      "id": "soultree:63072",
       "date": "2026-12-13",
       "startTime": "6:00 PM",
       "endTime": "7:15 PM",
@@ -148,7 +132,7 @@
       "sortKey": "2026-12-20T0660"
     },
     {
-      "id": "soultree:3030560",
+      "id": "soultree:107264",
       "date": "2026-12-20",
       "startTime": "5:30 PM",
       "endTime": "7:30 PM",
@@ -162,7 +146,7 @@
       "sortKey": "2026-12-20T1050"
     },
     {
-      "id": "soultree:3030576",
+      "id": "soultree:107280",
       "date": "2026-12-20",
       "startTime": "6:00 PM",
       "endTime": "7:15 PM",
@@ -192,7 +176,7 @@
       "sortKey": "2026-12-27T0660"
     },
     {
-      "id": "soultree:3020960",
+      "id": "soultree:98776",
       "date": "2026-12-27",
       "startTime": "6:00 PM",
       "endTime": "7:15 PM",
@@ -222,7 +206,7 @@
       "sortKey": "2027-01-03T0660"
     },
     {
-      "id": "soultree:13881288",
+      "id": "soultree:96032",
       "date": "2027-01-03",
       "startTime": "6:00 PM",
       "endTime": "7:15 PM",
