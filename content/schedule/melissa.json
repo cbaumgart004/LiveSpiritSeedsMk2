@@ -1,8 +1,8 @@
 {
   "_generated": "DO NOT EDIT BY HAND. Rebuilt daily by scripts/harvest-schedule.mjs.",
   "teacher": "Melissa Carey",
-  "generatedAt": "2026-12-12T02:24:11.573Z",
-  "rangeStart": "2026-12-12",
+  "generatedAt": "2026-12-13T01:06:28.829Z",
+  "rangeStart": "2026-12-13",
   "weeks": 4,
   "sources": [
     {
@@ -30,8 +30,8 @@
       "id": "cura",
       "label": "CURA Yoga Center",
       "status": "ok",
-      "classes": 1,
-      "scanned": 243
+      "classes": 0,
+      "scanned": 247
     },
     {
       "id": "prenatal",
@@ -70,22 +70,6 @@
   ],
   "sessions": [
     {
-      "id": "cura:b4e05265-2336-4277-aa81-32b228e0c529",
-      "date": "2026-12-12",
-      "startTime": "2:00 PM",
-      "endTime": "3:30 PM",
-      "timezone": "MST",
-      "name": "Sound Healing with Meditation & Pranayama",
-      "type": "",
-      "level": "",
-      "staff": "Melissa Carey",
-      "studio": "CURA Yoga Center",
-      "studioUrl": "https://curayogacenter.com/schedule/",
-      "bookUrl": "https://app.punchpass.com/org/5744/classes/20964266",
-      "cost": "",
-      "sortKey": "2026-12-12T0840"
-    },
-    {
       "id": "prenatal:75ed6e50-e652-4c85-9d8b-62ed85d4b8e2_1797184800",
       "date": "2026-12-13",
       "startTime": "11:00 AM",
@@ -102,7 +86,7 @@
       "sortKey": "2026-12-13T0660"
     },
     {
-      "id": "soultree:23462304",
+      "id": "soultree:9460672",
       "date": "2026-12-13",
       "startTime": "6:00 PM",
       "endTime": "7:15 PM",
@@ -132,7 +116,7 @@
       "sortKey": "2026-12-20T0660"
     },
     {
-      "id": "soultree:23644672",
+      "id": "soultree:9207104",
       "date": "2026-12-20",
       "startTime": "5:30 PM",
       "endTime": "7:30 PM",
@@ -146,7 +130,7 @@
       "sortKey": "2026-12-20T1050"
     },
     {
-      "id": "soultree:23644688",
+      "id": "soultree:9207120",
       "date": "2026-12-20",
       "startTime": "6:00 PM",
       "endTime": "7:15 PM",
@@ -176,7 +160,7 @@
       "sortKey": "2026-12-27T0660"
     },
     {
-      "id": "soultree:23694584",
+      "id": "soultree:9422488",
       "date": "2026-12-27",
       "startTime": "6:00 PM",
       "endTime": "7:15 PM",
@@ -206,7 +190,7 @@
       "sortKey": "2027-01-03T0660"
     },
     {
-      "id": "soultree:4349224",
+      "id": "soultree:9205224",
       "date": "2027-01-03",
       "startTime": "6:00 PM",
       "endTime": "7:15 PM",
