@@ -1,8 +1,8 @@
 {
   "_generated": "DO NOT EDIT BY HAND. Rebuilt daily by scripts/harvest-schedule.mjs.",
   "teacher": "Melissa Carey",
-  "generatedAt": "2026-12-16T19:25:23.203Z",
-  "rangeStart": "2026-12-16",
+  "generatedAt": "2026-12-17T15:46:13.430Z",
+  "rangeStart": "2026-12-17",
   "weeks": 4,
   "sources": [
     {
@@ -10,7 +10,7 @@
       "label": "Soul Tree Yoga",
       "status": "ok",
       "classes": 5,
-      "scanned": 159
+      "scanned": 160
     },
     {
       "id": "mesa",
@@ -31,7 +31,7 @@
       "label": "CURA Yoga Center",
       "status": "ok",
       "classes": 0,
-      "scanned": 250
+      "scanned": 248
     },
     {
       "id": "prenatal",
@@ -86,7 +86,7 @@
       "sortKey": "2026-12-20T0660"
     },
     {
-      "id": "soultree:49936",
+      "id": "soultree:8180664",
       "date": "2026-12-20",
       "startTime": "5:30 PM",
       "endTime": "7:30 PM",
@@ -100,7 +100,7 @@
       "sortKey": "2026-12-20T1050"
     },
     {
-      "id": "soultree:49952",
+      "id": "soultree:8180680",
       "date": "2026-12-20",
       "startTime": "6:00 PM",
       "endTime": "7:15 PM",
@@ -130,7 +130,7 @@
       "sortKey": "2026-12-27T0660"
     },
     {
-      "id": "soultree:51984",
+      "id": "soultree:5007256",
       "date": "2026-12-27",
       "startTime": "6:00 PM",
       "endTime": "7:15 PM",
@@ -160,7 +160,7 @@
       "sortKey": "2027-01-03T0660"
     },
     {
-      "id": "soultree:54240",
+      "id": "soultree:5085248",
       "date": "2027-01-03",
       "startTime": "6:00 PM",
       "endTime": "7:15 PM",
@@ -190,7 +190,7 @@
       "sortKey": "2027-01-10T0660"
     },
     {
-      "id": "soultree:108928",
+      "id": "soultree:1510592",
       "date": "2027-01-10",
       "startTime": "6:00 PM",
       "endTime": "7:15 PM",
