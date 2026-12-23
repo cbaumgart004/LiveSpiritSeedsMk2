@@ -1,8 +1,8 @@
 {
   "_generated": "DO NOT EDIT BY HAND. Rebuilt daily by scripts/harvest-schedule.mjs.",
   "teacher": "Melissa Carey",
-  "generatedAt": "2026-12-22T16:41:15.402Z",
-  "rangeStart": "2026-12-22",
+  "generatedAt": "2026-12-23T16:32:33.542Z",
+  "rangeStart": "2026-12-23",
   "weeks": 4,
   "sources": [
     {
@@ -31,7 +31,7 @@
       "label": "CURA Yoga Center",
       "status": "ok",
       "classes": 0,
-      "scanned": 243
+      "scanned": 247
     },
     {
       "id": "prenatal",
@@ -86,7 +86,7 @@
       "sortKey": "2026-12-27T0660"
     },
     {
-      "id": "soultree:7603264",
+      "id": "soultree:4106432",
       "date": "2026-12-27",
       "startTime": "6:00 PM",
       "endTime": "7:15 PM",
@@ -116,7 +116,7 @@
       "sortKey": "2027-01-03T0660"
     },
     {
-      "id": "soultree:45383488",
+      "id": "soultree:610424",
       "date": "2027-01-03",
       "startTime": "6:00 PM",
       "endTime": "7:15 PM",
@@ -146,7 +146,7 @@
       "sortKey": "2027-01-10T0660"
     },
     {
-      "id": "soultree:46920680",
+      "id": "soultree:3927336",
       "date": "2027-01-10",
       "startTime": "6:00 PM",
       "endTime": "7:15 PM",
@@ -176,7 +176,7 @@
       "sortKey": "2027-01-17T0660"
     },
     {
-      "id": "soultree:45411624",
+      "id": "soultree:4510976",
       "date": "2027-01-17",
       "startTime": "6:00 PM",
       "endTime": "7:15 PM",
