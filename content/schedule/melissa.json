@@ -1,15 +1,15 @@
 {
   "_generated": "DO NOT EDIT BY HAND. Rebuilt daily by scripts/harvest-schedule.mjs.",
   "teacher": "Melissa Carey",
-  "generatedAt": "2026-12-25T16:30:51.463Z",
-  "rangeStart": "2026-12-25",
+  "generatedAt": "2026-12-26T15:39:47.528Z",
+  "rangeStart": "2026-12-26",
   "weeks": 4,
   "sources": [
     {
       "id": "soultree",
       "label": "Soul Tree Yoga",
       "status": "ok",
-      "classes": 4,
+      "classes": 6,
       "scanned": 155
     },
     {
@@ -31,7 +31,7 @@
       "label": "CURA Yoga Center",
       "status": "ok",
       "classes": 0,
-      "scanned": 240
+      "scanned": 244
     },
     {
       "id": "prenatal",
@@ -86,7 +86,7 @@
       "sortKey": "2026-12-27T0660"
     },
     {
-      "id": "soultree:25592768",
+      "id": "soultree:36614816",
       "date": "2026-12-27",
       "startTime": "6:00 PM",
       "endTime": "7:15 PM",
@@ -98,6 +98,20 @@
       "studio": "Soul Tree Yoga",
       "studioUrl": "https://soultreecolorado.com/classes/yogaschedules/",
       "sortKey": "2026-12-27T1080"
+    },
+    {
+      "id": "soultree:36135744",
+      "date": "2027-01-02",
+      "startTime": "9:45 AM",
+      "endTime": "11:15 AM",
+      "timezone": "MST",
+      "name": "Soul Flow",
+      "type": "Classes",
+      "level": "",
+      "staff": "Melissa Carey (substitute)",
+      "studio": "Soul Tree Yoga",
+      "studioUrl": "https://soultreecolorado.com/classes/yogaschedules/",
+      "sortKey": "2027-01-02T0585"
     },
     {
       "id": "prenatal:75ed6e50-e652-4c85-9d8b-62ed85d4b8e2_1798999200",
@@ -116,7 +130,7 @@
       "sortKey": "2027-01-03T0660"
     },
     {
-      "id": "soultree:25479928",
+      "id": "soultree:36135808",
       "date": "2027-01-03",
       "startTime": "6:00 PM",
       "endTime": "7:15 PM",
@@ -146,7 +160,7 @@
       "sortKey": "2027-01-10T0660"
     },
     {
-      "id": "soultree:26083944",
+      "id": "soultree:35919312",
       "date": "2027-01-10",
       "startTime": "6:00 PM",
       "endTime": "7:15 PM",
@@ -158,6 +172,20 @@
       "studio": "Soul Tree Yoga",
       "studioUrl": "https://soultreecolorado.com/classes/yogaschedules/",
       "sortKey": "2027-01-10T1080"
+    },
+    {
+      "id": "soultree:5003432",
+      "date": "2027-01-16",
+      "startTime": "9:45 AM",
+      "endTime": "11:15 AM",
+      "timezone": "MST",
+      "name": "Soul Flow",
+      "type": "Classes",
+      "level": "",
+      "staff": "Melissa Carey (substitute)",
+      "studio": "Soul Tree Yoga",
+      "studioUrl": "https://soultreecolorado.com/classes/yogaschedules/",
+      "sortKey": "2027-01-16T0585"
     },
     {
       "id": "prenatal:75ed6e50-e652-4c85-9d8b-62ed85d4b8e2_1800208800",
@@ -176,7 +204,7 @@
       "sortKey": "2027-01-17T0660"
     },
     {
-      "id": "soultree:25392528",
+      "id": "soultree:5003528",
       "date": "2027-01-17",
       "startTime": "6:00 PM",
       "endTime": "7:15 PM",
