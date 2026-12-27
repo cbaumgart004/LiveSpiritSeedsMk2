@@ -1,8 +1,8 @@
 {
   "_generated": "DO NOT EDIT BY HAND. Rebuilt daily by scripts/harvest-schedule.mjs.",
   "teacher": "Melissa Carey",
-  "generatedAt": "2026-12-26T15:39:47.528Z",
-  "rangeStart": "2026-12-26",
+  "generatedAt": "2026-12-27T16:04:39.697Z",
+  "rangeStart": "2026-12-27",
   "weeks": 4,
   "sources": [
     {
@@ -10,7 +10,7 @@
       "label": "Soul Tree Yoga",
       "status": "ok",
       "classes": 6,
-      "scanned": 155
+      "scanned": 157
     },
     {
       "id": "mesa",
@@ -31,7 +31,7 @@
       "label": "CURA Yoga Center",
       "status": "ok",
       "classes": 0,
-      "scanned": 244
+      "scanned": 229
     },
     {
       "id": "prenatal",
@@ -86,7 +86,7 @@
       "sortKey": "2026-12-27T0660"
     },
     {
-      "id": "soultree:36614816",
+      "id": "soultree:49984816",
       "date": "2026-12-27",
       "startTime": "6:00 PM",
       "endTime": "7:15 PM",
@@ -100,7 +100,7 @@
       "sortKey": "2026-12-27T1080"
     },
     {
-      "id": "soultree:36135744",
+      "id": "soultree:49985360",
       "date": "2027-01-02",
       "startTime": "9:45 AM",
       "endTime": "11:15 AM",
@@ -130,7 +130,7 @@
       "sortKey": "2027-01-03T0660"
     },
     {
-      "id": "soultree:36135808",
+      "id": "soultree:50653272",
       "date": "2027-01-03",
       "startTime": "6:00 PM",
       "endTime": "7:15 PM",
@@ -160,7 +160,7 @@
       "sortKey": "2027-01-10T0660"
     },
     {
-      "id": "soultree:35919312",
+      "id": "soultree:7122112",
       "date": "2027-01-10",
       "startTime": "6:00 PM",
       "endTime": "7:15 PM",
@@ -174,7 +174,7 @@
       "sortKey": "2027-01-10T1080"
     },
     {
-      "id": "soultree:5003432",
+      "id": "soultree:7122624",
       "date": "2027-01-16",
       "startTime": "9:45 AM",
       "endTime": "11:15 AM",
@@ -204,7 +204,7 @@
       "sortKey": "2027-01-17T0660"
     },
     {
-      "id": "soultree:5003528",
+      "id": "soultree:49559736",
       "date": "2027-01-17",
       "startTime": "6:00 PM",
       "endTime": "7:15 PM",
