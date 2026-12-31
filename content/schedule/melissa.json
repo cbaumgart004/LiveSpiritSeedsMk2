@@ -1,16 +1,16 @@
 {
   "_generated": "DO NOT EDIT BY HAND. Rebuilt daily by scripts/harvest-schedule.mjs.",
   "teacher": "Melissa Carey",
-  "generatedAt": "2026-12-30T16:57:50.467Z",
-  "rangeStart": "2026-12-30",
+  "generatedAt": "2026-12-31T17:07:32.944Z",
+  "rangeStart": "2026-12-31",
   "weeks": 4,
   "sources": [
     {
       "id": "soultree",
       "label": "Soul Tree Yoga",
       "status": "ok",
-      "classes": 6,
-      "scanned": 156
+      "classes": 7,
+      "scanned": 154
     },
     {
       "id": "mesa",
@@ -31,7 +31,7 @@
       "label": "CURA Yoga Center",
       "status": "ok",
       "classes": 0,
-      "scanned": 233
+      "scanned": 227
     },
     {
       "id": "prenatal",
@@ -70,7 +70,7 @@
   ],
   "sessions": [
     {
-      "id": "soultree:20559224",
+      "id": "soultree:6986224",
       "date": "2027-01-02",
       "startTime": "9:45 AM",
       "endTime": "11:15 AM",
@@ -100,7 +100,7 @@
       "sortKey": "2027-01-03T0660"
     },
     {
-      "id": "soultree:20559288",
+      "id": "soultree:6986288",
       "date": "2027-01-03",
       "startTime": "6:00 PM",
       "endTime": "7:15 PM",
@@ -130,7 +130,7 @@
       "sortKey": "2027-01-10T0660"
     },
     {
-      "id": "soultree:20678224",
+      "id": "soultree:35249440",
       "date": "2027-01-10",
       "startTime": "6:00 PM",
       "endTime": "7:15 PM",
@@ -144,7 +144,21 @@
       "sortKey": "2027-01-10T1080"
     },
     {
-      "id": "soultree:20686576",
+      "id": "soultree:6726928",
+      "date": "2027-01-14",
+      "startTime": "8:00 AM",
+      "endTime": "9:15 AM",
+      "timezone": "MST",
+      "name": "All Levels Yoga",
+      "type": "Classes",
+      "level": "",
+      "staff": "Melissa Carey (substitute)",
+      "studio": "Soul Tree Yoga",
+      "studioUrl": "https://soultreecolorado.com/classes/yogaschedules/",
+      "sortKey": "2027-01-14T0480"
+    },
+    {
+      "id": "soultree:6727088",
       "date": "2027-01-16",
       "startTime": "9:45 AM",
       "endTime": "11:15 AM",
@@ -174,7 +188,7 @@
       "sortKey": "2027-01-17T0660"
     },
     {
-      "id": "soultree:20686672",
+      "id": "soultree:6727184",
       "date": "2027-01-17",
       "startTime": "6:00 PM",
       "endTime": "7:15 PM",
@@ -204,7 +218,7 @@
       "sortKey": "2027-01-24T0660"
     },
     {
-      "id": "soultree:20680608",
+      "id": "soultree:35271096",
       "date": "2027-01-24",
       "startTime": "6:00 PM",
       "endTime": "7:15 PM",
